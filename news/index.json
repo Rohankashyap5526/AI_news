@@ -1,8 +1,440 @@
 {
-  "generated_at": "2026-12-06T16:11:20.827871+05:30",
-  "latest_date": "2026-12-06",
-  "total_articles": 2000,
+  "generated_at": "2026-12-07T17:23:38.976627+05:30",
+  "latest_date": "2026-12-07",
+  "total_articles": 2050,
   "articles": [
+    {
+      "title": "Prognostic value of echocardiography in PAH highlighted through machine learning - Hospital Healthcare Europe",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb3IxTmx2Rm1SNG9xb1JXMnRpTGV4c0xud0RicmFFalpYLXdfczNEZHV0ak84a0wzby1xcDRRTFBRTjNLQjVRa3JCOGNuNUtGVmpiYzVUQkIweFpHeWFudFZ1bTU5eXV0b2tieVBISmg2ZHVGVXdESmZ6Y0NXNjlOdEZaQzlNMzV5emZrX3JQaGtJZ3dSTm4tZ2JKVUhnUllBdFJ5THl6ZVp3WWJZd3VlQjFaUktUN0VCY0UzaFdtOGM1RFBUUHJTM3NNUzRxcVltU1B1ZFlB?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 16:48 IST",
+      "summary": "Prognostic value of echocardiography in PAH highlighted through machine learning Hospital Healthcare Europe",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "How OpenAI & Anthropic AI Models Exposed Encryption Flaws - AI Magazine",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzR6TnBfT25YM1dXRjdJTlVGdGlJYlZ5YU41eEJFVWJBTXhPVFpjYkFyQ2lFZ1lNRGJVUjJfUEZrLVdCQmJGdkRvVkVqT3l3ajA4RTM0U3I4c0pSNTl6WnpLcV9YVzUwcmc2cVRCb3FhbEFtaFBkTlpIRjRHWGV3dW5fODJkdm1abUh3YnFIaEtTNkVpSXpVeHZPdEE5NUw0Sll0Mlk0QXJBNDBBVnRuRl9XQkw?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 16:47 IST",
+      "summary": "How OpenAI & Anthropic AI Models Exposed Encryption Flaws AI Magazine",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "AWS and Anthropic Bring Claude AI Models to Customers’ On-Premises Data Centres - TechAfrica News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEtvcm9fMUt5Y3hVdmtGV3RTaUlNbVFZTXBXbmN0SmFBY0otUDhWbmpCUGxQSEI4ZTVZYnNteUdscUphbzRlS3VkTksxUmh3aFY3dTJTWFRCb0U3UzI1M1J5OFFaeGZoeHdjcmE1akpObnNjME1qdTFjaGJPU1pRZkpseU9mQWZlSkpmSEhMVzc5X1FVazZ5b2J3?oc=5",
+      "source": "Google News — Anthropic",
+      "published": "2026-12-07 16:45 IST",
+      "summary": "AWS and Anthropic Bring Claude AI Models to Customers’ On-Premises Data Centres TechAfrica News",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Slotkin calls for AI pause, new agency to regulate industry - Detroit Free Press",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVRtd0k5NnFrd2JMNVN6NG1qZFRDOVdaMjYyWklCdDV4QnkxU2NrTGRjZnB3RktaOHlHaUE3c0puWVFPaXFpc2RfQ1VReGlBSWxsX0o1R1RKRzU4b01wMFpKMXg4NThHUHJTRzF3RXctZ1R2R3JUTUlFWVAyQW1TMVltX2FKcDBpMHpQWk53M0ZMNXN5bjRDTkJRbTh2SkQxRUd1TlZ1TkhMQmtaWGtIMmtFY1l1aElhUGZDX3VWM0ZWMkJUcUZYRWl6TVY?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 16:36 IST",
+      "summary": "Slotkin calls for AI pause, new agency to regulate industry Detroit Free Press",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "OpenAI and Other IPOs to Watch in 2027 - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15SzhVT2JhaUlmc2l2X20tTDU5ODdMZWpvRUFkUzQ2dFFHajU5Um1HUkptbDdJQk5YS0hIZ2l1ZVdpVGxyVmgxWWJySjJLb0JmSUt3NHloMzBMWGRBT3doLXRoN0stRnJGZVM4?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 16:30 IST",
+      "summary": "OpenAI and Other IPOs to Watch in 2027 Barron's",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Antigravity does everything Claude does, plus it's included with Google AI Pro - Android Police",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQclZDWExNOUZzNUEybWhrY09pOU5kWXZoSzRJUXVJbjB5TkY1eXA1X1hsRS1scG9ieFdmWHpoX1ZzWjVrQ1c4WGdvV0JOeDJzX1NvQTlfTDE2ZHNMeEVIaXZqczFXTER6MHMzaExZcVE0WTNZY1lzdXRXSk83UERGR3ViZkZ0VUlMMFl2RXlwRDUzemtROUxUV20yMDh5TlRUd0otSUxaYWxvdw?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 16:30 IST",
+      "summary": "Antigravity does everything Claude does, plus it's included with Google AI Pro Android Police",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 16:28 IST",
+      "summary": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work Reuters",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnMwRGlXOHNZcGVROVp1TnhyaVZnbDJZX1U5aDF4bWdQNXhSUDFsOVlPS2duZndONE84Nm1WOWROTVNFaWFGSHJmdllORmdPUWgxSURzQ1g1VkdTNmQtZjE3b2R2SW5XT3ZkZF9YNmFTQ0hTaXFJVjRZU0ZyY0t1TTlKT0o3RjdJSEIwMFVRYk9JQWozazZQNHVpN1c0YzJtaWp4bDA5S0lIby1zdUNqTXVmbmtiVkVVdlRZS1h0OUI2QQ?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 16:22 IST",
+      "summary": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame Yahoo Finance",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "EU Prepares AI Act Proceedings Against OpenAI and Anthropic Over Escaped AI Agents - Technology Org",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXpxdk00bkF0dHp5Z0hTbUVjVDNvS2J2OHp5V0pleG1EZGJVWXFnVzBNWWI5STl6Z3ZYNi15YmlXd01vbjE1VFh6RkhUcXczemU4ZFFOVzFmUTNqUUpnT25kNkpCWHgwLWhPanhrOUExR05uNS1XTXpHdjZIY21neTZxM1JBQ1JFaGozdXJ3TzE5ZEJMbmJvYXVLcw?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 16:11 IST",
+      "summary": "EU Prepares AI Act Proceedings Against OpenAI and Anthropic Over Escaped AI Agents Technology Org",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "DeepMind's AI flagged 1,109 published papers as wrong, and admits it may be wrong - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0QzZF9haFNOR18tODVQSXZlREdUcm9BeEVCQWpkSkNxOHlPcUV3dVl3NkRWY3dCMFVWMG9wTUEyWDdlVmNGX0JQS204Z1ZkcXRxdEFjUEdKajZPbGtzcVJrRTROX1JmOFVQYU1hWUFBTk93RUJnLUxaOWVibURLRzhTb0J5X3VyR0xMNGJ2cGhFZnViTE4zTmd2WEhOQTBRQzc4bjUwUU9Ydw?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 16:08 IST",
+      "summary": "DeepMind's AI flagged 1,109 published papers as wrong, and admits it may be wrong Startup Fortune",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 15:53 IST",
+      "summary": "AI data startup Datology raises $100 million at $1 billion valuation Reuters",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Apply Now: $75,000 for Research on AI and Employment - ICTworks",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSjdkcnFmcU1CNUpDNUE4cWZsdGkwN25LS2NrOENFUy1ZT1VLbXVWbVdhUlRCQ1hDY0YwZjYxQjNVbElDSkNLLUM3RllIYmh6LTlHcFV1dmpIcXdUWkdPM1Y0UjlKSzVoT1Y0d0lwRlR6YlRXQ3lHUkZlQ1dwazZXLQ?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 15:37 IST",
+      "summary": "Apply Now: $75,000 for Research on AI and Employment ICTworks",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Machine Learning Simplifies Classification of Cholangiocarcinoma Subtypes - Technology Networks",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeUNHbExQZHpJMWtfSjFNZE1fMEk1RFlEV3FQRnZaUWVxelc1QmdpeTBzWDQzVHBVYkF2dG5NUy1STUhabTdhVVVWTU1hYVF0RDdORTlVNmE5WkZMMG5maGpZdTVMNWNaWlo2TmZRcEVyU0x0cW1mWktJSFM3S2puRjRTcXN6LWh6VU9MV3NXcHRkYUFBOEw2cERtR1lkWndMQ09leGlidVZTQmNHS0JOODdUWENMczdIeGRacl9uMUs?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 15:34 IST",
+      "summary": "Machine Learning Simplifies Classification of Cholangiocarcinoma Subtypes Technology Networks",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "A California lawmaker wants to stop AI from being used to write the state's laws - NPR",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdE0xV1lRSkFvams2Wkd6cU9BMlZzczNCVDN1Xy1wWF9sQVpaX2U5OXV0VE9FQVRGSHBMWHlrclFsQmIySWJHc1VmaU5VUUF1R1FWQ3RudEdkY2tzMGtvQzZFSVhIckxuYVF5cFFQUndTbVFuYXlJa0NGYjcwNXc?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 15:30 IST",
+      "summary": "A California lawmaker wants to stop AI from being used to write the state's laws NPR",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Sber GigaEdge LLM: 129M Parameters, 73 MB, Offline - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUFsSTFHNEN2cTg2OUlLa2VZTWdaeGJWeVhkQ000ei1kNWhtRTVZWmFKbDI5NVU1YzJCS19aNUduSFlUYXN4TzdzUVlabG1lamJBOTJxQjJ2Z3I2WE81S1JBUEdCYVJDbmptU1lVQ2dRbnoyOENIWFFObTBiN1B3LUctanpvZVM4TWpaS3laWG1fR1p6?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 15:29 IST",
+      "summary": "Sber GigaEdge LLM: 129M Parameters, 73 MB, Offline shattered.io",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Marrying quantum chemistry with machine learning reveals how ions interact in water - Chemistry World",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2ttS2ZzX2U5NmRsS3dVYm9rbFVXdUFBS2xPODlNRXVIQS1qQ18yNnRHNmsxWktaTUlqT0RBd2k5dEM2WnJubE9LeHdDODdDX1kxMmVyVzFyTzNyalpXcUE5S3dfYnlaOVUtTzZOS2d5TW1kbkxWWWtIck9DOE83Z0VtaEdyY3o1RW5wX2ZRR2VLb3IxOUcyUXFfVHZHeTI4ejVtZDB0dndJc1lpT05NQjVJRTh2SWlFSDQ4RWE1V3FQWnY3eFRqZ25MVkwwYS1a?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 15:21 IST",
+      "summary": "Marrying quantum chemistry with machine learning reveals how ions interact in water Chemistry World",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Quantum Time Processors May Gain Faster Checks For Reliable Machine Learning - Quantum Zeitgeist",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObl85QV82SVBmY05yUWxlUHA1ZjJIalpiVWFKMDJXV0VDR093YjkweW9LMmRONkxCVnpScWFCanlZd2RFVHFRUUNhMnJteFExbEY4MzZlWURRMlJLREJ1eG42RHA3TlNJMjZrY0NCdWpsTWUycTBFSGc3R2tTQWpCQXNDdVpWVExVaHd3eDZpQWFXU0Rr?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 15:21 IST",
+      "summary": "Quantum Time Processors May Gain Faster Checks For Reliable Machine Learning Quantum Zeitgeist",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "How Mistral’s Crashtral Brings Physics AI to Engineering - AI Magazine",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUhPRkJOS0g4eWo4UjN0cnloUGxibUFTNTlVajJ1RWxmYlgzdGxEZVd3OFYyVEY4alhwRTRQN29yc1pHeFFLUEpfSlllNnFXZV9qSGtDT1pkSk9lajI3azdLcUJ5V3BWUkF3dG5PSm93QVl5cW9LMGdXWW9EbjlBMHBtZnVDZlIyUlRRLWxhcWJScFFLR1huYkJ0YkVGNFZ2U29JQlRJVQ?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 15:14 IST",
+      "summary": "How Mistral’s Crashtral Brings Physics AI to Engineering AI Magazine",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Anthropic boss backs global AI pause if China included - Tech Xplore",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qNGZxR2lSLWoxMWZjUWJOLXFaR2xTSloxMy1SblVyQk8zemlJMldybUlFaGpOTnc4UUdya0RMNjY4ZG55eFAtRTFTd3ZtcGFRNWxLdVdtVW1JanBEUWYwRUxWUXdOUHVwdkl0NGNlR2JXZk85bGttbTJ5Zw?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 15:10 IST",
+      "summary": "Anthropic boss backs global AI pause if China included Tech Xplore",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 - SecurityWeek",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 15:05 IST",
+      "summary": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 SecurityWeek",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Sergey Brin Is Back at Google AI: The 60-Hour Week Push - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzVhWWJVb3FvaVNMaS1yVU9jQi10MnZ6SXd5LTBodlA1ckpWMS01UmwzMUZIamJvbXdVdkMwWDlaSHpwM0J6U1RtSjF6Q2V3cThjaFV3cks4TnprLTF5Vk1aY3ZMem1waHZ3b0pHTjZkbDNKRDNKUEgzamE4c0pIcWlCVWtwY3VjdE45N2FDSTQ?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 14:54 IST",
+      "summary": "Sergey Brin Is Back at Google AI: The 60-Hour Week Push shattered.io",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Quantum Simulation Could Use Machine Learning To Map Dynamics Faster - Quantum Zeitgeist",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORjFWcUJCN29Bb29GMGNfenJkNXZnei1RcXpEVkFzaldQVXhLRzF3Sk9KUVhQbHNOYl8wdVVXcDJ1MFhaZG5DZFVsXzVpbVd6aW12N3RIVk1CdFpNRjJwSnk2M0FSN3ByUmVKbFFqdUhVQ2t6ajZpRE44MG5XR01OUGVZT0JUWlM1ZmFhb2M3SjBWYURqN0V3?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 14:47 IST",
+      "summary": "Quantum Simulation Could Use Machine Learning To Map Dynamics Faster Quantum Zeitgeist",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Machine learning for polyethylene and polypropylene data - Plastics News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTdRaXJMa2hDckpCa2pYMXhEbV8tZmRwcWh6YzR1N2dHOGhuUEI5M1l3bHBVWWNXaUU1Z2ZnR1ItM2gzenBlN1laMllieFdURWxvUnhfWERCNWNvVHdsV0cxam5lMDVmMjFuQ0pGTVZPY3BsM3ZjNHNzTVUyZHhqbWM2eVZReXVfLVo1QU5pZXJsRjNpYmNUOUJUQVRLMTRncTFPYjR1V1FKVnkzNnBlNDJGU3Y5TTUybTFoc1JTTQ?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 14:30 IST",
+      "summary": "Machine learning for polyethylene and polypropylene data Plastics News",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "OpenAI CEO says humanity on 'eve of singularity,' warns of risks from rapid AI advances - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdlVFajVwdEVNWmFwb01EaFR4Y3ZETXFabXVrU1lHa09VbElpZUhGRHVaY3kzZWdRNURzek53ek5Qa2cybDRHWktPM1NwcUFOLUNBQjg3OEd1cnJUQlBqZEI2UGNNSWp0R1JJWnQ2cEQxYUk1QnJjb2t4bTVBUzZjSHVmZ0ZJRWlZSFVwNG5uYThVQzJVaVR4QXdnV0lIUTluOXliSTRueS1JaERDX05kdDhXQ1puMzR4bTJ0VWxuQnp2b2l2VnB1MVBtWFNxRHVWSUE?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 14:16 IST",
+      "summary": "OpenAI CEO says humanity on 'eve of singularity,' warns of risks from rapid AI advances Anadolu Ajansı",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Machine learning reveals heterogeneity in the association between daily step count and body mass index - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCUWZ6TGxNMG5BcEJDcGdVcFowcS1NdTI0RGc5LTFjQ3hJMXIyNFA5QW9WVGtQMHNmQlB0cXFYT19oRXl5MElFNHFPSHV0c0wyWmItekp4X2pWSkp3N3R3?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 14:04 IST",
+      "summary": "Machine learning reveals heterogeneity in the association between daily step count and body mass index Nature",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "What happens when an AI agent encounters an unexpected path? - Telefónica",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0pwQUdrV1ExZm5WSmhOR0xaaWJ4WjJBbXFqZ3otdVk0U0ZoLUhKbWlNdE5CMzJBeGpaMzNYSzlKeDdHN0I0OWsxZUZMS2hjR3duclRXWWUyNjFoUUxrb21BazNGRDFwUENpbVZLeUJkWDNZRHF5NmhOQ1U2U1R3a1MyY1REN3oxd2RXdFZkWmM5Z2hn?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 14:00 IST",
+      "summary": "What happens when an AI agent encounters an unexpected path? Telefónica",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "How Italy is bringing artificial intelligence into parliamentary democracy - Decode39",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FiUEFNbFNMajRkNExWY0szQWhyVFJULVBwaS05dGktWm5Kbl9hWFRodW9pZXF6VWxkUVBRWHVOc3VvT2t4akd3WVRBYlJqMlREZDVQSWVJQzJRY2FXazVrT1dHZWJmWURvSi1XejhCSjJzbkVocERIU1ZiekxmYmRDemF4UmR4QXRzcFphYWRMTElYTGRxSVNHVmNtWWhSSE5sNw?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 13:57 IST",
+      "summary": "How Italy is bringing artificial intelligence into parliamentary democracy Decode39",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
+      "source": "Google News — Anthropic",
+      "published": "2026-12-07 13:54 IST",
+      "summary": "Exclusive: Anthropic CEO calls for stronger regulation of AI ABC News - Breaking News, Latest News and Videos",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Google at NeurIPS 2026 - Sydney - Google Research",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTRScE1iX2s1bHFUYzhzZHgyRjZXWWRMcC16cDZJWjYzY0RQRjh6d3pFdmlsMEpvRHFRWnhoaWEzb0VQdS1UM1E3a3lQb1hXRjBvX3B4a0d4MkNlazVnMmZIR1dsT2xUTmY5TjB6MEpndXZyQjZqMXM5MUpJYU1TVVFXdw?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 13:45 IST",
+      "summary": "Google at NeurIPS 2026 - Sydney Google Research",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "AI Threats to Markets Are Becoming Real, Indian Regulator Says - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05PNXJSbTNaa2tDd1IyRkZUbHVUTXZZSV80TjFIcXJWdV9xSWR4Mm5hcDBBS2lCRXMzSXJfa0k1OEY3RmJaZkk0Qnp1bVFneGFPNW90LUsyZXZsYTJTQkljLXRZSmJ6Q2ZNQUF4Y1d3Tno0LS1lUUdkdlFVT3RSLW9rUFFSNFRnd3F1LVdfc1E0UkxRT2FpNnVtWnRMWFZiVnVaanFvVkZyRU0ySTc0bG9R?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 13:00 IST",
+      "summary": "AI Threats to Markets Are Becoming Real, Indian Regulator Says Bloomberg",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Cody Miller: What Should We Allow Artificial Intelligence To Do? - New Jersey Globe",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWJYTDVDNTd3N0QtWWNoTDRrcXgyOGZHampHOThPM0xTQ2tZVWtWcE5VQkFKVnFnS09XcmJUYTdsZnpWalYyQzJOajZ4UjZZT2RNWTFoa0ZLclNnNXdEeGFudmJjb3JQVUJVT3U3cVBnb0lqaWE5cmxqVlBGRFpfbFFObzYyRkZTUTJiSENRMDdCMW8yREU1cG1pU0RhSy01MVNIRA?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 11:54 IST",
+      "summary": "Cody Miller: What Should We Allow Artificial Intelligence To Do? New Jersey Globe",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "OpenAI CEO Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSy1sVllsYUM5WlAzcnRUN2haREM4VDFGX1BuTmNSbmt6ZS1oM2tUbjFvMk9fZ0xVMEpVeEFmdDNGdE1XSjkwdGhJd0IyU2hWN0RkcDRzWmdleFRNdzJhX25mUzlJVFd6TFQyeWdUeXZNLUNIT2k5b0wzVjJPZkFyVTEzVVJDTEc0TlRMdW5yM0VHVGRidm04aUNYczJQNVFVNlppWVpsSEhjUW9OeGZNamZnbjJOWTVvNVJEcmtqeFh5YUhVSWFDYXo5d2ViTjl2d3FyeU5VZENwdEhmdExBa2hDQnlrOXNrd3BMOE5NNnlvaE0?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 11:39 IST",
+      "summary": "OpenAI CEO Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions Forbes",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "I let ChatGPT plan my Elf on the Shelf mischief — these 5 ideas are genius - Tom's Guide",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdE5PMmpvUlQ5RmM0LU9maGstRi0zWXNaaG04aG9lNEwwUFhTY1dKbGd5VEstZ2hVM2pWOEJmM3Q5QWtGZjFoeXloQmdvNEgyVWduQWVXVXFJQk1GYjVuMHVVemRseXBIQUVkV2syM2NfREMwT1ZkTURERHp0MjE0VV85eG5MNWgyRVpuU3RGM3VtV2xGLU9qYkVnOFA5eW13cG5XVURvbmI4YXRmRkE?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 11:33 IST",
+      "summary": "I let ChatGPT plan my Elf on the Shelf mischief — these 5 ideas are genius Tom's Guide",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 11:13 IST",
+      "summary": "My open letter to Congress about AI | Bill Gates Gates Notes",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11clRQT05jbEZaWXlnM3hqQTRud2xoOGtlOU1EeENuMFgxSGNRc3JBQkVBQ0tKbkxlZVNNbEotellqOS1JcWhwbWtnTXNwNDNpd1d6Q0NsZDk2RzM0UjZkcERvTmFseFotWDJrbjlpbTFoUjd6XzZXRVg0R2g?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 11:12 IST",
+      "summary": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned The Hacker News",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Google’s Circle to Search is the most useful AI feature on your phone — here are 7 hidden tricks to try right now - Tom's Guide",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORGQtUWpkSDdqc25LbWNVNjFnTEk4VDRoaDVkWi1IbmFMdEhkUVZncS1ick9OUF9pMExGa09TeHNxOE1nWVJmMjcweklTVzhfTE9hZmc3b0RoOUo2TVh5eEc0NXRzTm4wT2U3VXNTN2s1ZXlrd25vZGRQanJ0S1ZOY1hrOXVGMkdyUGtNSmFPbjVscjJrdHUwOXM1cUgtbW50dk5qb0tfMlJfcmpKUXRMM0c0TkFCazJ3eEJ5dzVqYUJUR1ZRbnJYaTcwVkdJWjhzYVkzWFhpQlVxNzhUdm82RUNSOG44U2RX?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 11:00 IST",
+      "summary": "Google’s Circle to Search is the most useful AI feature on your phone — here are 7 hidden tricks to try right now Tom's Guide",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’ - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1Vrekh0TmFqblVIZXRGNXBJYl9FRE5Xb1JxbW45bjZwRU5fUWFRaHNMc2U2UW1DSDBVckE5V05jNWZ1ZGpMWG9LcEQxS3JqZUYwY2xpaG1CMWl5WEtkUEZNOVpJbGFsblY4TUxfUGZWSm1ncl8zMkk5NVNRdDFkTnJ0S2JLa2VOa256bkNGbHM2aTBCMUh6Yk5NbTRqWDVyNkZwVEk1TnNVaVZCRXfSAbMBQVVfeXFMTXJabDF2YVRLbk5UcVZjRTg4cXZWQTgzMTU3STE2NnpyUGFiUnc1SUJ5czNPTkNHb0hwWFdpWUg2SXdZNFV6M3A4cHRGZkQxRFNnclIwaFVXbUplLXhoVy00NldwVHR3NnZPTzA0V1VJR3o4dVZtVUZGbjZwbVVoOXJqMnJUNU50VG1JUWhMYjR4UEFhZmZleHFRZDhVNzhXMzFadVd2QWhSVWI1TUs1X1VvUzA?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 10:21 IST",
+      "summary": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’ Al Jazeera",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Liu Cixin on AI: Why Does Human-Created Artificial Intelligence Increasingly Resemble \"Alien Civilization\"? - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd3ZUY3d1TWFJc3RUNE9KYUlnNk9VNkhxa0lWMjhuS09UTV9sNHBoTkZtX1FSVklkODVzVVZ1U3FjbXVUamFEUDExS2g5Qm40cW5z?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-07 09:53 IST",
+      "summary": "Liu Cixin on AI: Why Does Human-Created Artificial Intelligence Increasingly Resemble \"Alien Civilization\"? 36Kr",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-07 08:49 IST",
+      "summary": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh WSJ",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Machine learning moderately predicts myocardial injury after on-pump bypass surgery - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDM0a2w4Q00tZkxlZFcyX2ZZU01lNWUtRlc0c05CR21QRkt6b3YwbmRqZkRpOWlsVU40MG9GMTVVUHBsdUdkTEZ1bURsZTVZa3dhSzdoUTZ3R3NzZFJmc3YwdjdpTU9jVWZFRU1zZmdKVEVfWXNwYnR5Z2VBb18xeGJSX1VPLTFOdFI4RzlZWUhvZmx3NU9yc1BqNGFOc0xQc2lrNXdqMlFZNTNV?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-07 07:36 IST",
+      "summary": "Machine learning moderately predicts myocardial injury after on-pump bypass surgery Bioengineer.org",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Google DeepMind Open-Sources Formalized Code for Nearly 28,000 Papers; AI Flags 1,109 as Having \"Key Conclusions Disproven\" - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RWE1SYjI0ZWxLWWdMQk9EVFRZMUFpMEYyUHNGNHhnOHY3VmpOMWlzbTl5OHdVYTRSWGNuOVlKYnZQTDFwUE15TGYtblJtcFVUcmk4VTMxM05nNFlkZTl1dXVYZ09PTnV5VUEyQ1MtQmtRNWh0WUE?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 07:36 IST",
+      "summary": "Google DeepMind Open-Sources Formalized Code for Nearly 28,000 Papers; AI Flags 1,109 as Having \"Key Conclusions Disproven\" BigGo Finance",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Google Maps Is Getting Gemini AI In CarPlay - InsideEVs",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 05:40 IST",
+      "summary": "Google Maps Is Getting Gemini AI In CarPlay InsideEVs",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Tech Mahindra to Deploy Google Gemini Enterprise Across 50k Employees to Accelerate Global Agentic AI Adoption - The Fast Mode",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY3NqRkRoRUF1NDZ2clNrWGtrYnpLTW5kYnI3YW5XOW1WbHRmaXBmd19CUUU0ODQ1Z2VxZU1mYnFvVzcwaUdObjlDMDFVRm1kbFIxZGZFSkxRRUZ3V2wtQzUwcFpvS3kzbU5PQ2o4RjVhRHJtaG0xVnU4ZGFlX08tTG9hZ1RCVVhPTHZuU1l3RE1NNEJwVlJ1eGRWeERZdXBYTFdmV2FpNkhVeHJTWmphcVdYMnVpZmozWU9NUWVrTkE5aHQ5aDQweHVXb2tRNm5GVHZrUTVmYjlLZlZiVHhCVE1FbllpVnRhZUZsQ0plMDdncHBpOHlaUg?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 05:33 IST",
+      "summary": "Tech Mahindra to Deploy Google Gemini Enterprise Across 50k Employees to Accelerate Global Agentic AI Adoption The Fast Mode",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Is Sergey Brin back at Google? Yes, the co-founder works on Gemini AI, but without a title - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamdoUWotSTRfM2J3cXNnVzROdlNVd2xHWjV6eVZRV0x3dkstZWVDYXRES2hnUEp0THF3dGdZSFhvRHlVWnE1ejlhdjBVSGM5X0pTZWYwd1B0bVRtQnR6eDc0Umlmakl0Nm8tVjZIMXMyenpGQnZvZE9aaWlqYVFCTl82NXdhYWM1TXB5LTRMeXJyQlJkWV9pQ2x3Z0VTaGc?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 01:51 IST",
+      "summary": "Is Sergey Brin back at Google? Yes, the co-founder works on Gemini AI, but without a title Nacionale",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-07 00:30 IST",
+      "summary": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI The Information",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Vatican Commission on Artificial Intelligence in Early Stages of AI Guidelines - Rome Reports",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJqUktpbDBBM3hSSkVkcFV5ZExOR09HYUM5TEV6N1ZwMUl1UkdzNWVaa1VDb0VrOXhDMGE1dWl3RndoYVFpNWpnM3FWb2IyQ1laenZnamhXNFY0eEswdEdHN05MV3liNDIzLVNhckVISHVPZkYxOGdfMy1tT1pUSWtKY0s0QlM3ZEkycE9RWC1QVjNMSy0xSF9OVW5yTGV5RGxpNzF0YlduaC16Y1RiaHNoVkdGNnZWcm9nQkZn?oc=5",
+      "source": "Google News — Artificial Intelligence",
+      "published": "2026-12-06 22:30 IST",
+      "summary": "Vatican Commission on Artificial Intelligence in Early Stages of AI Guidelines Rome Reports",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "AI Advances Blood Disorder Detection in Resource-Limited Settings - EMJ",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanBqalcwbjJSaWFxclI5VktNMjI3X1FNMlJwTjBBYjZyRThFYUdPWHdieWVHN1ZnZUlrVEhIOG1xdm5NWGtsS2lpeThLS2dpNm9pVnNtc0MwaklfeXphazliOHpNenpkNXNqOE83RGhCR2dINjVDR3Awc0wwN2llLVhtY3gwZUN4MlJSakNfUzJtN3ljb1kwcVJ6Nk1KVUVQM090b1BEakZRT2lod1E?oc=5",
+      "source": "Google News — Machine Learning",
+      "published": "2026-12-06 21:34 IST",
+      "summary": "AI Advances Blood Disorder Detection in Resource-Limited Settings EMJ",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats - 9to5Google",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGl6clZESUtMOGlRT083WEUtYi1iSk8wdWdNY1Z1R3d0Q3FhZ09nMWdPd3Q1Z2oycHM4cTloTWRScmZyeUh3OUVjUk9kRkt5ZE1iaEVucFdYZmt2X1J0UjdKcjJtUHNPYWtObWkzb29NTlhuN0VwT0lHNF9CdlhUZ3JkQjdXSTBoODMyUHlsNlFLdGNlNUdpVVM1XzBFS1dTOEpBOHFnQjlKYmJPeGc?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-06 19:30 IST",
+      "summary": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats 9to5Google",
+      "image": "",
+      "date": "2026-12-07"
+    },
     {
       "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5",
@@ -310,6 +742,15 @@
       "date": "2026-12-06"
     },
     {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+      "source": "Google News — OpenAI",
+      "published": "2026-12-05 23:05 IST",
+      "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI",
+      "image": "",
+      "date": "2026-12-07"
+    },
+    {
       "title": "Claude Challenges Adobe, Microsoft - SaasRise",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVy1DUW5UWnIxdUp2clBXdlhNQmw1aERBaG1STGN2QXg0T3pOWFNzNS00XzhYek80SEM4Wmh1ck9rZnVQZ3dzUVh3Q0FPSk5kSkFwZXFfUmlZT2NvQTh2U0ctYUVkNjRwQWJGbFF5d3plaTJDMWZwV2xNZU1jdHgyX1JiRTVCWWtzLWEtVDcwdWktZHVmeXpoQkMtd2hzLV9QUTMtYkpjTkhpb0pDSDQ1WnZLLVBWUU9jVmVUYUdyLWhPNEYyeGxpaUxzeFIxQ25DYVZMMVpaMVJWbWRX?oc=5",
       "source": "Google News — Anthropic",
@@ -326,6 +767,15 @@
       "summary": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models The Decoder",
       "image": "",
       "date": "2026-12-06"
+    },
+    {
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5",
+      "source": "Google News — Google DeepMind",
+      "published": "2026-12-05 21:37 IST",
+      "summary": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models The Decoder",
+      "image": "",
+      "date": "2026-12-07"
     },
     {
       "title": "Artificial intelligence fears cannot be ignored - Taipei Times",
