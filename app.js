@@ -31,7 +31,7 @@ function summaryFor(article) {
 }
 const publishedLabel = article => article.published || article.date || "Recent";
 const isSaved = article => bookmarks().includes(storyId(article));
-const readMinutes = article => Math.max(1, Math.ceil(((article.summary || "") + " " + (article.title || "")).trim().split(/\\s+/).length / 220)) + " MIN READ";
+const readMinutes = article => Math.max(1, Math.ceil(((article.summary || "") + " " + (article.title || "")).trim().split(/\s+/).length / 220)) + " MIN READ";
 function imageMarkup(article) {
   const src = safeImage(article);
   return '<div class="story-image ' + (src ? "" : "image-fallback") + '">' +
