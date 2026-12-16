@@ -59,7 +59,7 @@ function filteredArticles() {
   );
   list.sort((a, b) => {
     if (sort === "title") return (a.title || "").localeCompare(b.title || "");
-    const left = Date.parse(a.published || "") || 0, right = Date.parse(b.published || "") || 0;
+    const parseDate = value => { const normalized = String(value || "").replace(" IST", "+05:30").replace(" ", "T"); const parsed = Date.parse(normalized); return Number.isFinite(parsed) ? parsed : 0; };\n    const left = parseDate(a.published), right = parseDate(b.published);
     return sort === "oldest" ? left - right : right - left;
   });
   return list;
