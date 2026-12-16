@@ -46,16 +46,16 @@
 
       <div id="topics" class="toolbar">
         <div class="filters" aria-label="Filter by topic">
-          <button class="filter active" data-cat="All">All stories</button><button class="filter" data-cat="AI">Artificial intelligence</button><button class="filter" data-cat="Machine Learning">Machine learning</button><button class="filter" data-cat="OpenAI">OpenAI</button><button class="filter" data-cat="Google">Google / DeepMind</button><button class="filter" data-cat="Anthropic">Anthropic</button>
+          <button class="filter active" data-cat="All">All stories</button><button id="savedFilter" class="filter saved-filter" type="button">Saved (0)</button><button class="filter" data-cat="AI">Artificial intelligence</button><button class="filter" data-cat="Machine Learning">Machine learning</button><button class="filter" data-cat="OpenAI">OpenAI</button><button class="filter" data-cat="Google">Google / DeepMind</button><button class="filter" data-cat="Anthropic">Anthropic</button>
         </div>
         <div class="view-controls"><label class="select-wrap"><span>DATE</span><select id="date" aria-label="Filter by date"><option value="all">All dates</option></select></label><label class="select-wrap"><span>SORT</span><select id="sort" aria-label="Sort stories"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label></div>
       </div>
 
-      <div class="feed-status"><p id="result" aria-live="polite">Loading stories…</p><span class="feed-note">Open a story to read its details</span></div>
+      <div class="feed-status"><p id="result" aria-live="polite">Loading stories…</p><div class="feed-tools"><span id="lastUpdatedLabel" class="feed-note">Latest archive</span><button id="refreshNews" class="utility-button" type="button">↻ Refresh</button></div></div>
       <div id="featured"></div>
       <div id="grid" class="news-grid"><div class="loading">Gathering today's AI signals…</div></div>
       <div id="pagination" class="pagination" aria-label="News pages"></div>
-      <div id="empty" class="empty-state" hidden><span>⌕</span><h3>No matching stories</h3><p>Try another keyword or clear your filters.</p></div>
+      <div id="empty" class="empty-state" hidden><span>⌕</span><h3 id="emptyTitle">No matching stories</h3><p id="emptyText">Try another keyword or clear your filters.</p><button id="clearFilters" class="utility-button" type="button">Clear filters</button></div><section id="recentSection" class="recent-section" hidden><div class="recent-heading"><span class="eyebrow">YOUR READING LIST</span><h3>Recently opened</h3></div><div id="recentList" class="recent-list"></div></section><div id="toast" class="toast" role="status" aria-live="polite"></div>
     </section>
 
     <section class="reading-note">
